@@ -8,7 +8,7 @@ A slowly rusting digital installation.
 
 ```text
 ██████████████████████████████████████████████████████████████████████████░░░░░░
-Metal: 92.0%                                                          Rust: 8.0%
+Metal: 91.9%                                                          Rust: 8.1%
 
 Deployed: 2026-03-08
 Duration: 3650 days
